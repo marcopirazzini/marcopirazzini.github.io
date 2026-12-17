@@ -46,3 +46,18 @@
 .post article h2 {
   margin-top: 2rem;
 }
+
+// Tighter footer: less space between the end of the page and the copyright line
+footer.sticky-bottom {
+  padding-top: 1rem;
+  padding-bottom: 1rem;
+}
+
+// The footer's `mt-5` (3rem) comes from tailwind.css as an !important rule inside
+// `@layer components`. Layered !important beats unlayered !important, and earlier
+// layers win for !important, so the override has to live in the earlier `base` layer.
+@layer base {
+  footer.sticky-bottom {
+    margin-top: 1rem !important;
+  }
+}

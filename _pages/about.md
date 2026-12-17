@@ -9,11 +9,10 @@ profile:
   image: picture_MP.png
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p style="white-space: nowrap"><i class="fa-solid fa-envelope"></i> marco[dot]pirazzini[at]yale.edu</p>
-    <p style="display: block; white-space: nowrap"><a href="https://github.com/marcopirazzini" title="GitHub"><i class="fa-brands fa-github"></i> github.com/marcopirazzini</a></p>
-    <p style="display: block"><a href="https://www.linkedin.com/in/marco-pirazzini-40619a134/" title="LinkedIn"><i class="fa-brands fa-linkedin"></i> LinkedIn</a></p>
-
-# <a href="https://scholar.google.com/citations?user=YOUR_ID" title="Google Scholar"><i class="ai ai-google-scholar"></i> Scholar</a> ·
+    <p style="white-space: nowrap"><i class="fa-solid fa-envelope fa-fw"></i> marco[dot]pirazzini[at]yale.edu</p>
+    <p style="display: block; white-space: nowrap"><a href="https://github.com/marcopirazzini" title="GitHub"><i class="fa-brands fa-github fa-fw"></i> github.com/marcopirazzini</a></p>
+    <p style="display: block"><a href="https://scholar.google.com/citations?user=wsrSg7YAAAAJ" title="Google Scholar"><i class="ai ai-google-scholar" style="width: 1.25em; text-align: center"></i> Google Scholar</a></p>
+    <p style="display: block"><a href="https://www.linkedin.com/in/marco-pirazzini-40619a134/" title="LinkedIn"><i class="fa-brands fa-linkedin fa-fw"></i> LinkedIn</a></p>
 
 selected_papers: false # includes a list of papers marked as "selected={true}"
 social: false # includes social icons at the bottom of the page
